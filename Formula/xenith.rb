@@ -1,0 +1,36 @@
+# Homebrew formula for Xenith (https://github.com/jhayonline/xenith).
+# Its source of truth is packaging/homebrew/xenith.rb in that repository.
+class Xenith < Formula
+  desc "Strictly typed compiled language and its language server"
+  homepage "https://github.com/jhayonline/xenith"
+  license "MIT"
+  url "https://github.com/jhayonline/xenith/archive/refs/tags/v0.1.0.tar.gz"
+  sha256 "c4445547e3da8fffaad02e79a4f4a984ae312b9d7626b5ceaf87c73f520f24e4"
+  head "https://github.com/jhayonline/xenith.git", branch: "main"
+
+  depends_on "rust" => :build
+  # Compiled programs link against OpenSSL; macOS ships SQLite and, with the
+  # Command Line Tools Homebrew already requires, the cc that links them.
+  depends_on "openssl@3"
+
+  def install
+    system "cargo", "install", *std_cargo_args
+    (share/"xenith/editors").install "editors/nvim"
+  end
+
+  def caveats
+    <<~EOS
+      Xenith links programs with the system C compiler. Check the setup with:
+        xenith doctor
+    EOS
+  end
+
+  test do
+    assert_match version.to_s, shell_output("#{bin}/xenith --version") unless build.head?
+    system bin/"xenith", "new", "hello"
+    cd "hello" do
+      system bin/"xenith", "build"
+      system "./target/host/debug/hello"
+    end
+  end
+end
