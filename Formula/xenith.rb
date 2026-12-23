@@ -1,5 +1,5 @@
-# Homebrew formula for Xenith. It lives in a tap, the GitHub repository
-# jhayonline/homebrew-xenith, as Formula/xenith.rb; see README.md here.
+# Homebrew formula for Xenith (https://github.com/jhayonline/xenith).
+# Its source of truth is packaging/homebrew/xenith.rb in that repository.
 class Xenith < Formula
   desc "Strictly typed compiled language and its language server"
   homepage "https://github.com/jhayonline/xenith"
