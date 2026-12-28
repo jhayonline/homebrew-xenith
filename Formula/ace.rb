@@ -2,8 +2,8 @@
 class Ace < Formula
   desc "Package manager for the Xenith language"
   homepage "https://github.com/jhayonline/ace"
-  url "https://github.com/jhayonline/ace/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "db7d0e7d8bc724595493e84107739f2a7196c31e9a59b4174debcd43b8c3cf51"
+  url "https://github.com/jhayonline/ace/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "ac7e36cb1a5d5ece10441c757b3e4307b88092a1f0e9b6c8fe4c65442a470159"
   license "MIT"
   head "https://github.com/jhayonline/ace.git", branch: "main"
 
