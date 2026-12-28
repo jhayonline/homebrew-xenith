@@ -8,6 +8,12 @@ brew install jhayonline/xenith/xenith
 xenith doctor
 ```
 
+[ace](https://github.com/jhayonline/ace), the package manager, brings Xenith with it:
+
+```sh
+brew install jhayonline/xenith/ace
+```
+
 `brew install --HEAD jhayonline/xenith/xenith` builds the latest `main` instead
 of the newest release.
 
