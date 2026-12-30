@@ -2,8 +2,8 @@
 class Ace < Formula
   desc "Package manager for the Xenith language"
   homepage "https://github.com/jhayonline/ace"
-  url "https://github.com/jhayonline/ace/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "ac7e36cb1a5d5ece10441c757b3e4307b88092a1f0e9b6c8fe4c65442a470159"
+  url "https://github.com/jhayonline/ace/archive/refs/tags/v0.3.1.tar.gz"
+  sha256 "86f48727c3cbb2e9f94c71377ac3ba9fb606219325df2b599818e555ca1f5b1d"
   license "MIT"
   head "https://github.com/jhayonline/ace.git", branch: "main"
 
@@ -11,8 +11,8 @@ class Ace < Formula
 
   # The one package that ace needs. An ace can't fetch it before there is an ace.
   resource "toml" do
-    url "https://github.com/jhayonline/toml/archive/refs/tags/v0.1.0.tar.gz"
-    sha256 "421eab63e55e7904ad84ecaea08f88d18f82c714c02c3dfc48b30c885f998061"
+    url "https://github.com/jhayonline/toml/archive/refs/tags/v0.1.1.tar.gz"
+    sha256 "940e32a87beab65b8bc1c69743c02d3115c200faa69ecc724926d365a0284476"
   end
 
   def install
